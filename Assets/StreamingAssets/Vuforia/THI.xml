@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="orchester" size="0.200000 0.135804" />
+    <ImageTarget name="harfe" size="0.200000 0.207792" />
+    <ImageTarget name="geige_3" size="0.200000 0.198377" />
+    <ImageTarget name="floetenfrau" size="0.200000 0.167965" />
+    <ImageTarget name="trumpet" size="0.200000 0.281294" />
+    <ImageTarget name="orchestra" size="0.200000 0.415837" />
+    <ImageTarget name="kontrabass" size="0.200000 0.224682" />
+    <ImageTarget name="geige_2" size="0.200000 0.163686" />
+    <ImageTarget name="floetenmann_2" size="0.200000 0.397778" />
+    <ImageTarget name="harpe" size="0.200000 0.207684" />
+    <ImageTarget name="klavier" size="0.200000 0.220022" />
+    <ImageTarget name="Floetenmann" size="0.200000 0.170346" />
+    <ImageTarget name="Geige_1" size="0.200000 0.196791" />
+    <ImageTarget name="enginemarker" size="0.200000 0.200000" />
+  </Tracking>
+</QCARConfig>
